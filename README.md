@@ -1,7 +1,7 @@
 # Awesome 3D Non-Lambertian List
 
 > A curated list of papers and resources linked to 3D Reconstruction and Novel View Synthesis on Non-Lambertian Surfaces.
-> This repository serves as a companion to our under-review manuscript **3D Reconstruction and Novel View Synthesis on Non-Lambertian Surfaces: A Survey**.
+> This repository serves as a companion to our IJCV manuscript **[3D Reconstruction and Novel View Synthesis on Non-Lambertian Surfaces: A Survey](https://link.springer.com/article/10.1007/s11263-026-03122-5)**. Click [here](https://rdcu.be/8e7TqQ8Anvba) to Paper PDF. 
 
 # ReadMe
 
