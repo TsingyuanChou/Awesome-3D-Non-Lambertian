@@ -28,15 +28,14 @@ If you find this work useful, please kindly cite our paper.
     <h2 class="title">BibTeX</h2>
     <pre><code>@article{zhou_3d_2026,
 	title = {3D Reconstruction and Novel View Synthesis on Non-Lambertian Surfaces: A Survey},
-  author = {Zhou, Qingyuan and Liu, Xinyi and Yang, Weidong and Song, Jiayi and Liu, Youquan and Sun, Lihao and Fei, Ben and He, Ying and Ouyang, Wanli},
+  	author = {Zhou, Qingyuan and Liu, Xinyi and Yang, Weidong and Song, Jiayi and Liu, Youquan and Sun, Lihao and Fei, Ben and He, Ying and Ouyang, Wanli},
 	journal = {International Journal of Computer Vision},
-  volume = {134},
-  number = {12},
-  year = {2026},
+  	volume = {134},
+  	number = {12},
+  	year = {2026},
 	pages = {535},
 	url = {https://doi.org/10.1007/s11263-026-03122-5},
-	doi = {10.1007/s11263-026-03122-5},
-}
+	doi = {10.1007/s11263-026-03122-5}
 }</code></pre>
   </div>
 </section>
